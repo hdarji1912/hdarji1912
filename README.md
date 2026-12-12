@@ -9,9 +9,7 @@
 <br>
 
 <h1 align="center">
-  <marquee behavior="scroll" direction="left" scrollamount="10">
-    🔥 HARDIK DARJI 🔥
-  </marquee>
+Hi, I'm Hardik Darji 👋
 </h1>
 
 <h3 align="center">

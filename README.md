@@ -12,6 +12,15 @@
 Hi, I'm Hardik Darji 👋
 </h1>
 
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img
+      src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=E6501B&center=true&width=650&lines=Junior+DevOps+Engineer;Cloud+%7C+CI%2FCD+%7C+Docker+%7C+Kubernetes;Automating+Reliable+Deployments"
+      alt="Typing SVG"
+    />
+  </a>
+</div>
+
 <h3 align="center">
 Cloud & DevOps Engineer
 </h3>
